@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arley Torres | Productor de Multimedia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="intro-content">
+            <img src="imagenes/logoarley.png" alt="Logo Arley Torres" class="logo-intro">
+        </div>
+    </div>
+
+    <div id="contenido-pagina">
+
+        <header class="navbar">
+            <div class="logo">
+                <a href="#inicio">
+                    <img src="imagenes/logoarley.png" alt="Arley Torres Logo" class="logo-img">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#contacto" id="btn-contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="inicio" class="hero-carousel-container">
+            <div class="carousel-view">
+                <button class="carousel-arrow prev-arrow">&#10094;</button>
+                
+                <div class="carousel-track">
+                    <div class="carousel-slide"><img src="imagenes/imagen1.JPG" alt="Streetwear Drop 1"></div>
+                    <div class="carousel-slide"><img src="imagenes/Imagen8.jpg" alt="Streetwear Drop 2"></div>
+                    <div class="carousel-slide"><img src="imagenes/imagen4.jpg" alt="Streetwear Drop 4"></div>
+                    <div class="carousel-slide"><img src="imagenes/imagen18.jpg" alt="Streetwear Drop 4"></div>
+                    <div class="carousel-slide"><img src="imagenes/imagen7.jpg" alt="Streetwear Drop 4"></div>
+                    <div class="carousel-slide"><img src="imagenes/imagen2.jpg" alt="Streetwear Drop 4"></div>
+                    <div class="carousel-slide"><img src="imagenes/imagen19.jpg" alt="Streetwear Drop 4"></div>
+                    <div class="carousel-slide"><img src="imagenes/imagen20.jpg" alt="Streetwear Drop 4"></div>
+                </div>
+                
+                <button class="carousel-arrow next-arrow">&#10095;</button>
+            </div>
+
+            <div class="hero-content-bottom">
+                <h2>Creatividad, Diseño y Contenido Urbano</h2>
+                <p>Especializado en producciones audiovisuales, fotografía profesional y desarrollo de marcas con identidad propia.</p>
+                <a href="Portafolio.pdf" class="btn" target="_blank">Ver Portafolio</a>
+            </div>
+        </section>
+
+        <section id="proyectos" class="projects-section">
+            <h2 class="section-title">Mis Proyectos</h2>
+
+            <div class="projects-tabs">
+                <span class="tab active">Fotografía</span>
+                <span class="tab">Producciones</span>
+                <a href="https://www.instagram.com/starsurban?igsh=c2xvMm5yYmRjNjAw" target="_blank" class="tab">Marca de Ropa</a>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card culture-card-3d">
+                    <div class="mini-carousel-container">
+                        <div class="mini-carousel-track">
+                            <div class="mini-slide"><img src="imagenes/imagen9.jpg" alt="Cultura Urbana 1"></div>
+                            <div class="mini-slide"><img src="imagenes/imagen10.JPG" alt="Cultura Urbana 2"></div>
+                            <div class="mini-slide"><img src="imagenes/imagen11.jpg" alt="Cultura Urbana 3"></div>
+                            <div class="mini-slide"><img src="imagenes/imagen12.JPG" alt="Cultura Urbana 4"></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Artistas Urbanos</h3>
+                        <p>Sesión fotográfica de artistas locales.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <video autoplay muted loop playsinline preload="auto" controls style="width: 100%; height: 100%; object-fit: cover; display: block; position: absolute; top: 0; left: 0;">
+                            <source src="./imagenes/videoplayback.mp4" type="video/mp4">
+                            Tu navegador no soporta videos incorporados.
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <h3>Producción Audiovisual</h3>
+                        <p>Creación de contenido dinámico, reels y storyboards conceptuales para marcas.</p>
+                    </div>
+                </div>
+
+                <a href="manualdemarca.pdf" target="_blank" class="enlace-tarjeta">
+                    <div class="project-card brand-card-3d">
+                        <div class="mini-carousel-container">
+                            <div class="mini-carousel-track">
+                                <div class="mini-slide"><img src="imagenes/imagen13.JPG" alt="Manual Portada"></div>
+                                <div class="mini-slide"><img src="imagenes/imagen14.JPG" alt="Manual Logo"></div>
+                                <div class="mini-slide"><img src="imagenes/imagen15.JPG" alt="Manual Colores"></div>
+                                <div class="mini-slide"><img src="imagenes/imagen16.JPG" alt="Manual Tipografía"></div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Diseño de Manual de Marca <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.9rem; margin-left: 5px; opacity: 0.7;"></i></h3>
+                            <p>Desarrollo de identidad visual, paleta de colores, manual de marca corporativo, logotipos y dirección creativa.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.youtube.com/@LEYLOHG" target="_blank" class="enlace-tarjeta-musica">
+                    <div class="project-card music-card-3d">
+                        <div class="project-image-musica">
+                            <video autoplay loop muted playsinline>
+                                <source src="imagenes/smoke.mp4" type="video/mp4">
+                                Tu navegador no soporta videos.
+                            </video>
+                        </div>
+                        <div class="project-info-musica">
+                            <span class="badge-musica">Último Lanzamiento</span>
+                            <h3>Mi Música / Videoclips <i class="fab fa-youtube" style="color: #ff0000; margin-left: 5px;"></i></h3>
+                            <p>Escucha mis barras, producciones musicales y proyectos audiovisuales independientes. Haz clic para ver todos los videoclips oficiales en mi canal de YouTube.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="habilidades" class="skills-section">
+            <h2 class="section-title">Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-card ps"><i class="fab fa-adobe"></i><h3>Photoshop (Ps)</h3><p>Edición y montaje fotográfico avanzado.</p></div>
+                <div class="skill-card ai"><i class="fab fa-adobe"></i><h3>Illustrator (Ai)</h3><p>Diseño vectorial e identidad de marca.</p></div>
+                <div class="skill-card ae"><i class="fab fa-adobe"></i><h3>After Effects (Ae)</h3><p>Animación y motion graphics.</p></div>
+                <div class="skill-card lr"><i class="fab fa-adobe"></i><h3>Lightroom (Lr)</h3><p>Corrección de color y revelado digital.</p></div>
+                <div class="skill-card pr"><i class="fab fa-adobe"></i><h3>Premiere Pro (Pr)</h3><p>Edición de video profesional y narrativa audiovisual.</p></div>
+            </div>
+        </section>
+
+        <footer>
+            <div style="color: #666666; font-size: 0.9rem; margin-bottom: 20px;">
+                <p style="margin: 5px 0;">© 2026 Arley Torres. Todos los derechos reservados.</p>
+                <p style="margin: 5px 0;">Bogotá, Colombia | Contacto Profesional</p>
+            </div>
+            <div style="margin-top: 15px;">
+                <span style="color: #ffffff; font-family: inherit; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; font-size: 0.85rem; border: 1px solid #ffffff; padding: 8px 20px; border-radius: 4px;">
+                    Vista Completa
+                </span>
+            </div>
+        </footer>
+
+        <div id="modal-contacto" class="modal-container">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h2>CONÉCTATE CONMIGO</h2>
+                <p>¿Tienes un proyecto en mente, un drop de ropa o una producción musical? Hablemos.</p>
+                
+                <div class="contacto-links">
+                    <a href="https://instagram.com/leylo.hg" target="_blank" class="contacto-card instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                        <small>@leylo.hg</small>
+                    </a>
+
+                    <a href="https://wa.me/573015571921" target="_blank" class="contacto-card whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                        <small>+57 301 557 1921</small>
+                    </a>
+
+                    <a href="mailto:emanuel.torres033@gmail.com" class="contacto-card correo">
+                        <i class="far fa-envelope"></i>
+                        <span>Correo Electrónico</span>
+                        <small>emanuel.torres033@gmail.com</small>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- 1. CONTROL DEL INTRO ANIMADO (PRELOADER) ---
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                setTimeout(() => {
+                    preloader.classList.add('desaparecer');
+                }, 3500); 
+            }
+        });
+
+        // --- 2. LOGICA AUTOMÁTICA E INTERACTIVA ---
+        document.addEventListener("DOMContentLoaded", () => {
+
+            // --- A. DETECTAR ELEMENTOS DEL CARRUSEL GRANDE SUPERIOR ---
+            const trackPrincipal = document.querySelector('.carousel-track');
+            const prevArrow = document.querySelector('.prev-arrow');
+            const nextArrow = document.querySelector('.next-arrow');
+            const slidesPrincipales = document.querySelectorAll('.carousel-track .carousel-slide');
+
+            if (trackPrincipal && prevArrow && nextArrow && slidesPrincipales.length > 0) {
+                const anchoDesplazamiento = slidesPrincipales[0].offsetWidth + 25;
+
+                nextArrow.addEventListener('click', () => {
+                    if (trackPrincipal.scrollLeft + trackPrincipal.clientWidth >= trackPrincipal.scrollWidth - 10) {
+                        trackPrincipal.scrollLeft = 0;
+                    } else {
+                        trackPrincipal.scrollLeft += anchoDesplazamiento;
+                    }
+                });
+
+                prevArrow.addEventListener('click', () => {
+                    if (trackPrincipal.scrollLeft <= 0) {
+                        trackPrincipal.scrollLeft = trackPrincipal.scrollWidth;
+                    } else {
+                        trackPrincipal.scrollLeft -= anchoDesplazamiento;
+                    }
+                });
+
+                let autoScroll = setInterval(() => {
+                    if (trackPrincipal.scrollLeft + trackPrincipal.clientWidth >= trackPrincipal.scrollWidth - 10) {
+                        trackPrincipal.scrollLeft = 0;
+                    } else {
+                        trackPrincipal.scrollLeft += anchoDesplazamiento;
+                    }
+                }, 4000);
+
+                trackPrincipal.addEventListener('mouseenter', () => clearInterval(autoScroll));
+                trackPrincipal.addEventListener('mouseleave', () => {
+                    autoScroll = setInterval(() => {
+                        if (trackPrincipal.scrollLeft + trackPrincipal.clientWidth >= trackPrincipal.scrollWidth - 10) {
+                            trackPrincipal.scrollLeft = 0;
+                        } else {
+                            trackPrincipal.scrollLeft += anchoDesplazamiento;
+                        }
+                    }, 4000);
+                });
+            }
+
+            // --- B. EFECTO INCLINACIÓN 3D REAL EN LAS FOTOS DEL CARRUSEL GRANDE ---
+            if (slidesPrincipales.length > 0) {
+                slidesPrincipales.forEach(slide => {
+                    slide.addEventListener('mousemove', (e) => {
+                        const rect = slide.getBoundingClientRect();
+                        const x = e.clientX - rect.left; 
+                        const y = e.clientY - rect.top; 
+                        const rotacionX = ((y - (rect.height / 2)) / (rect.height / 2)) * -15; 
+                        const rotacionY = ((x - (rect.width / 2)) / (rect.width / 2)) * 15; 
+                        slide.style.transform = `perspective(1000px) rotateX(${rotacionX}deg) rotateY(${rotacionY}deg) scale3d(1.05, 1.05, 1.05)`;
+                    });
+                    
+                    slide.addEventListener('mouseleave', () => {
+                        slide.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+                        slide.style.transition = "transform 0.4s ease";
+                    });
+
+                    slide.addEventListener('mouseenter', () => {
+                        slide.style.transition = "none";
+                    });
+                });
+            }
+
+            // --- C. MINI CARRUSELES DE TARJETAS DE PROYECTOS (ABAJO) ---
+            const trackCultura = document.querySelector('.culture-card-3d .mini-carousel-track');
+            const slidesCultura = trackCultura ? trackCultura.querySelectorAll('.mini-slide') : [];
+            if (trackCultura && slidesCultura.length > 0) {
+                let indexC = 0;
+                setInterval(() => {
+                    indexC++;
+                    if (indexC >= slidesCultura.length) indexC = 0;
+                    const ancho = trackCultura.offsetWidth;
+                    trackCultura.scrollLeft = indexC * ancho;
+                }, 3500); 
+            }
+
+            const trackBrand = document.querySelector('.brand-card-3d .mini-carousel-track');
+            const slidesBrand = trackBrand ? trackBrand.querySelectorAll('.mini-slide') : [];
+            if (trackBrand && slidesBrand.length > 0) {
+                let indexB = 0;
+                setInterval(() => {
+                    indexB++;
+                    if (indexB >= slidesBrand.length) indexB = 0;
+                    const ancho = trackBrand.offsetWidth;
+                    trackBrand.scrollLeft = indexB * ancho;
+                }, 4500);
+            }
+
+            // --- D. EFECTO MULTIDIMENSIONAL EN LAS DOS TARJETAS DE PROYECTOS DE ABAJO ---
+            const tarjetasProyectos3D = document.querySelectorAll('.culture-card-3d, .brand-card-3d, .music-card-3d');
+            tarjetasProyectos3D.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const MathX = ((x - (rect.width / 2)) / (rect.width / 2)) * 10;
+                    const MathY = ((y - (rect.height / 2)) / (rect.height / 2)) * -10;
+                    card.style.transform = `perspective(1000px) rotateX(${MathY}deg) rotateY(${MathX}deg)`;
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg)`;
+                    card.style.transition = "transform 0.5s ease";
+                });
+                card.addEventListener('mouseenter', () => {
+                    card.style.transition = "none";
+                });
+            });
+
+            // --- E. LÓGICA INTERACTIVA PARA DESPLEGAR CONTACTO ---
+            const btnContacto = document.getElementById('btn-contacto');
+            const modalContacto = document.getElementById('modal-contacto');
+            const closeContacto = document.querySelector('.close-modal');
+
+            if (btnContacto && modalContacto) {
+                btnContacto.addEventListener('click', (e) => {
+                    e.preventDefault(); 
+                    modalContacto.style.display = 'flex';
+                });
+
+                closeContacto.addEventListener('click', () => {
+                    modalContacto.style.display = 'none';
+                });
+
+                window.addEventListener('click', (e) => {
+                    if (e.target === modalContacto) {
+                        modalContacto.style.display = 'none';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
